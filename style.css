@@ -1,0 +1,426 @@
+/* =====================================================
+   NEXORA INTEL AI
+   PREMIUM PINK LAVENDER GLASSMORPHISM THEME
+   ===================================================== */
+
+
+/* ---------- MAIN BACKGROUND ---------- */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 10% 15%,
+            rgba(190, 105, 180, 0.15),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(135, 105, 210, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #110F1B 0%,
+            #1D1729 50%,
+            #261A32 100%
+        );
+
+    color: #F8EDF7 !important;
+}
+
+
+/* ---------- MAIN CONTENT ---------- */
+
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1250px;
+}
+
+
+/* ---------- HEADINGS ---------- */
+
+.stApp h1 {
+    color: #F5C8DF !important;
+    font-weight: 850 !important;
+}
+
+.stApp h2 {
+    color: #F2C5E4 !important;
+    font-weight: 800 !important;
+}
+
+.stApp h3 {
+    color: #EFC9E8 !important;
+    font-weight: 750 !important;
+}
+
+.stApp h4 {
+    color: #F5D9EC !important;
+    font-weight: 700 !important;
+}
+
+
+/* ---------- NORMAL TEXT ---------- */
+
+.stApp p,
+.stApp li,
+.stApp label,
+.stApp span {
+    color: #F2EAF4;
+}
+
+.stMarkdown p {
+    color: #EDE3F0 !important;
+    line-height: 1.65;
+}
+
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: #D5C4DE !important;
+}
+
+
+/* ---------- SIDEBAR ---------- */
+
+[data-testid="stSidebar"] {
+    background:
+        linear-gradient(
+            180deg,
+            #211729 0%,
+            #292039 55%,
+            #362442 100%
+        ) !important;
+
+    border-right: 1px solid #765477;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #F6C9E5 !important;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #F0E4F2 !important;
+}
+
+
+/* ---------- SIDEBAR RADIO NAVIGATION ---------- */
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(220,170,220,0.12);
+    border-radius: 12px;
+    padding: 10px;
+    transition: 0.2s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: rgba(222,145,202,0.18);
+    border-color: #E9A9D0;
+}
+
+
+/* ---------- HERO BANNER ---------- */
+
+.stApp [data-testid="stMarkdownContainer"] div[style*="linear-gradient(120deg"] {
+    border: 1px solid rgba(255,255,255,0.55);
+    box-shadow: 0 10px 35px rgba(220,120,190,0.20);
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.stApp [data-testid="stMarkdownContainer"] div[style*="linear-gradient(120deg"] h1 {
+    color: #30152F !important;
+    font-weight: 850 !important;
+}
+
+.stApp [data-testid="stMarkdownContainer"] div[style*="linear-gradient(120deg"] p {
+    color: #38213D !important;
+    font-weight: 650 !important;
+}
+
+
+/* ---------- BUTTONS ---------- */
+
+.stButton button,
+.stLinkButton a {
+    background:
+        linear-gradient(
+            110deg,
+            #F1B9D8,
+            #D8B8F0,
+            #ECAED7
+        ) !important;
+
+    color: #29152E !important;
+
+    border: 1px solid #F7D9EE !important;
+    border-radius: 14px !important;
+
+    font-weight: 750 !important;
+    padding: 10px 20px !important;
+
+    box-shadow: 0 4px 15px rgba(224,135,195,0.16);
+
+    transition: all 0.25s ease !important;
+}
+
+.stButton button p,
+.stLinkButton a p {
+    color: #29152E !important;
+}
+
+.stButton button:hover,
+.stLinkButton a:hover {
+    background: #F8CBE6 !important;
+
+    border-color: #FFFFFF !important;
+
+    box-shadow: 0 0 20px rgba(240,160,215,0.45);
+
+    transform: translateY(-2px);
+}
+
+
+/* ---------- TEXT INPUTS ---------- */
+
+.stTextInput input,
+.stTextArea textarea {
+    background: #342940 !important;
+
+    color: #FFFFFF !important;
+
+    border: 1px solid #A981AC !important;
+    border-radius: 12px !important;
+}
+
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder {
+    color: #D2C1D9 !important;
+    opacity: 1;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #F0ACD6 !important;
+    box-shadow: 0 0 0 2px rgba(240,172,214,0.15);
+}
+
+
+/* ---------- SELECT BOX ---------- */
+
+.stSelectbox [data-baseweb="select"] > div,
+.stMultiSelect [data-baseweb="select"] > div {
+    background: #342940 !important;
+
+    border: 1px solid #A981AC !important;
+    border-radius: 12px !important;
+}
+
+.stSelectbox [data-baseweb="select"] *,
+.stMultiSelect [data-baseweb="select"] * {
+    color: #FFFFFF !important;
+}
+
+
+/* ---------- DROPDOWN OPTIONS ---------- */
+
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background: #30243A !important;
+    border: 1px solid #A981AC !important;
+}
+
+[role="option"] {
+    background: #30243A !important;
+    color: #FFFFFF !important;
+}
+
+[role="option"]:hover {
+    background: #68466D !important;
+    color: #FFFFFF !important;
+}
+
+
+/* ---------- METRIC CARDS ---------- */
+
+[data-testid="stMetric"] {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(73,49,83,0.90),
+            rgba(48,39,68,0.95)
+        );
+
+    border: 1px solid #806287;
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.18);
+}
+
+[data-testid="stMetricValue"] {
+    color: #F7C5E4 !important;
+    font-weight: 850 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #F0E2F0 !important;
+}
+
+
+/* ---------- CONTENT CARDS ---------- */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(64,47,76,0.78),
+            rgba(39,32,57,0.92)
+        ) !important;
+
+    border: 1px solid rgba(207,151,202,0.42) !important;
+
+    border-radius: 18px !important;
+
+    padding: 10px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+
+    transition: 0.25s ease;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    border-color: #E8A8D5 !important;
+
+    box-shadow: 0 8px 24px rgba(220,130,195,0.15);
+}
+
+
+/* ---------- NEWS CONTENT ---------- */
+
+[data-testid="stMarkdownContainer"] h3 {
+    color: #F5C8DF !important;
+}
+
+[data-testid="stMarkdownContainer"] p {
+    color: #EEE5F1 !important;
+}
+
+[data-testid="stCaptionContainer"] {
+    color: #D6BFDB !important;
+}
+
+
+/* ---------- ALERT MESSAGES ---------- */
+
+[data-testid="stAlert"] {
+    background: rgba(80,52,91,0.65) !important;
+
+    border: 1px solid #A47CA9 !important;
+
+    border-radius: 14px !important;
+}
+
+[data-testid="stAlert"] p {
+    color: #FFFFFF !important;
+}
+
+
+/* ---------- DIVIDERS ---------- */
+
+hr {
+    border-color: rgba(205,155,205,0.35) !important;
+}
+
+
+/* ---------- EXPANDERS ---------- */
+
+[data-testid="stExpander"] {
+    background: rgba(57,43,69,0.85) !important;
+
+    border: 1px solid #88658C !important;
+
+    border-radius: 14px !important;
+}
+
+[data-testid="stExpander"] summary {
+    color: #F6D2EA !important;
+}
+
+
+/* ---------- CHECKBOXES ---------- */
+
+.stCheckbox label {
+    color: #F2EAF4 !important;
+}
+
+
+/* ---------- SCROLLBAR ---------- */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1B1725;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #A66E9E;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #E5A9D0;
+}
+
+
+/* ---------- SELECTION ---------- */
+
+::selection {
+    background: #EAB6D8;
+    color: #29152E;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    visibility: hidden;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 768px) {
+
+    .main .block-container {
+        padding: 1rem;
+    }
+
+    .stApp h1 {
+        font-size: 27px !important;
+    }
+
+    .stApp h2 {
+        font-size: 23px !important;
+    }
+
+    .stButton button,
+    .stLinkButton a {
+        width: 100%;
+    }
+}
